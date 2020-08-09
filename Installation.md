@@ -1,0 +1,1 @@
+Install by typing but clone url
